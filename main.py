@@ -72,7 +72,14 @@ while True:
         continue
     if user == "/save":
         text = user_input_data(history)
-        data = extract_user_data(text)
+        if not text:
+            print("empty")
+            continue
+        try:
+            data = extract_user_data(text)
+        except Exception as e:
+            print(problems.get(type(e).__name__, default_msg))
+            continue
 
         try:
             with open(filename, encoding="utf-8") as f:
