@@ -47,7 +47,7 @@ Enter a username when asked, then chat.
 | Command | What it does |
 |---|---|
 | `/show` | Prints everything you have said so far |
-| `/save` | Extracts facts from your messages and saves them to your JSON file |
+| `/save` | saves them to your JSON file |
 | `exit` | Quits the program |
  
 Example:
@@ -57,7 +57,7 @@ username: rahim
 You: my name is rahim and I am 20
 Bot: Nice to meet you, Rahim! ...
 You: /save
-saved {'name': 'rahim', 'age': 20}
+saved
 ```
  
 ## Files
