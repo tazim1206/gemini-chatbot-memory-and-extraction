@@ -37,7 +37,7 @@ GEMINI_API_KEY=your_key_here
 4. Run:
  
 ```
-python stateless.py
+python main.py
 ```
  
 ## Usage
@@ -67,7 +67,7 @@ saved
 | `main.py` | The chatbot |
 | `requirements.txt` | Python dependencies |
 | `.env.example` | Template for your API key file |
-| `user_<username>.json` | Saved facts for each user (created automatically, not committed) |
+| `<user_name>.json` | Saved facts for each user (created automatically, not committed) |
  
 ## Limitations
  
