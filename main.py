@@ -17,7 +17,7 @@ problems = {
     "AuthenticationError": "API key is not set or might there is a fault in API",
     "NotFoundError": "There is a problem in your model",
     "APIConnectionError": "Your connection is weak",
-    "KeyboardInterrupt": "Programme is stopped because of your fuckin typing"
+    "KeyboardInterrupt": "Programme is stopped"
 }
 default_msg = "something went wrong"
 
